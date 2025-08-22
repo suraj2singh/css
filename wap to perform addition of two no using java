@@ -1,0 +1,10 @@
+import java.util*;
+public class main {
+public static void main(strings[]args){
+scanner sc = new
+scanner (system.in);
+int a=sc.nextInt();
+int b=sc.nextInt();
+system.out.println("sum="+(a=b));
+}
+}
